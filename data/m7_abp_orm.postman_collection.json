@@ -1,0 +1,558 @@
+{
+  "info": {
+    "_postman_id": "f8ae8e20-04eb-43dd-b3ce-9242d64232a2",
+    "name": "m7_abp_orm",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56972954",
+    "_collection_link": "https://go.postman.co/collection/56972954-f8ae8e20-04eb-43dd-b3ce-9242d64232a2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "USER",
+      "item": [
+        {
+          "name": "GET ALL USERS",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CREATE NEW USER",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                {
+                  "key": "firstName",
+                  "value": "Pedro",
+                  "type": "text",
+                  "uuid": "bba55e99-0036-458a-8f8a-ee6e31bc30f1"
+                },
+                {
+                  "key": "lastName",
+                  "value": "Cabezas",
+                  "type": "text",
+                  "uuid": "0fd32365-6ab3-43db-9410-eae01f71e32f"
+                },
+                {
+                  "key": "rut",
+                  "value": "22.222.222-0",
+                  "type": "text",
+                  "uuid": "6992f01d-0e65-4b26-9ab4-fcd93afcc351"
+                },
+                {
+                  "key": "email",
+                  "value": "p.cabezas36@gmail.com",
+                  "type": "text",
+                  "uuid": "474647cb-8cab-4750-822e-ecfdcf5779fd"
+                },
+                {
+                  "key": "password",
+                  "value": "p3c436!!",
+                  "type": "text",
+                  "uuid": "81fe5d86-d22d-427a-8929-072429b10857"
+                },
+                {
+                  "key": "username",
+                  "value": "p.rod_c36",
+                  "type": "text",
+                  "uuid": "ae061032-85c0-4396-b833-9f05b3ed310e"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "UPDATE USER BY ID",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"firstName\": \"Pedro\",\r\n  \"lastName\": \"Cabezas\",\r\n  \"rut\": \"22.222.222-4\",\r\n  \"email\": \"p.cabezas.test@gmail.com\",\r\n  \"password\": \"p3c436!!\",\r\n  \"username\": \"p.rod_c37\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE USER BY ID",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"firstName\": \"Pedro\",\r\n  \"lastName\": \"Cabezas\",\r\n  \"rut\": \"22.222.222-4\",\r\n  \"email\": \"p.cabezas.test@gmail.com\",\r\n  \"password\": \"p3c436!!\",\r\n  \"username\": \"p.rod_c37\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET USER BY ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/users/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "PRODUCTS",
+      "item": [
+        {
+          "name": "GET PRODUCT BY ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/products/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "products",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET ALL PRODUCTS",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/products",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "products"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CREATE NEW PRODUCT",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                {
+                  "key": "name",
+                  "value": "Juego de Ollas de 6 piezas",
+                  "type": "text",
+                  "uuid": "d73cd962-6e78-47a1-a986-9ea0dc8117a8"
+                },
+                {
+                  "key": "description",
+                  "value": "Juego de ollas de acero inoxidable con cobertura de teflón para evitar residuos al cocinar.",
+                  "type": "text",
+                  "uuid": "487e94a3-7bbd-4b01-9301-f8c9798e115f"
+                },
+                {
+                  "key": "price",
+                  "value": "60000",
+                  "type": "text",
+                  "uuid": "4d157d7e-0078-42e4-8129-057a2a2fc94b"
+                },
+                {
+                  "key": "stock",
+                  "value": "40",
+                  "type": "text",
+                  "uuid": "0bfe9445-e5cd-49c8-92d8-47db58af7cdc"
+                },
+                {
+                  "key": "categoryId",
+                  "value": "3",
+                  "type": "text",
+                  "uuid": "0942b964-a7e1-4244-8d5a-3e550233d378"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/products",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "products"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "UPDATE PRODUCT",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"Antideslizante Gris Claro\",\r\n    \"description\": \"Antideslizante de bañera, con adherencias adicionales inferiores para mayor seguridad. Con una cuerda para secado rápido en exterior.\",\r\n    \"price\": \"10000\",\r\n    \"stock\": \"20\" \r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/products/20",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "products",
+                "20"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE PRODUCT BY ID",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/products/12",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "products",
+                "12"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "CATEGORIES",
+      "item": [
+        {
+          "name": "GET ALL CATEGORIES",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/categories",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "categories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CREATE NEW CATEGORY",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": " {\r\n            \"id\": 6,\r\n            \"name\": \"Logia y Exterior\"\r\n        }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/categories",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "categories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET CATEGORY BY ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/categories/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "categories",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "PROFILE",
+      "item": [
+        {
+          "name": "GET PROFILE BY ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/profiles/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "profiles",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET EXIST USERNAME",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/profiles/username/al.sandv25",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "profiles",
+                "username",
+                "al.sandv25"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "UPDATE USERNAME",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\"username\": \"r.S0lorz4c\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/profiles/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "profiles",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "SALES",
+      "item": [
+        {
+          "name": "GET ALL SALES",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/sales",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "sales"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "CREATE NEW SALE",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"userId\": 4,\r\n  \"cart\": [\r\n    {\r\n      \"productId\": 3,\r\n      \"quantity\": 1\r\n    },\r\n    {\r\n      \"productId\": 15,\r\n      \"quantity\": 1\r\n    },\r\n    {\r\n      \"productId\": 16,\r\n      \"quantity\": 1\r\n    }\r\n  ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/sales",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "sales"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET SALE BY ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/sales/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "sales",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+<div class="app-shell">
+    <aside class="sidebar" aria-label="Navegación principal">
+        <div class="brand"><span class="brand-mark">H</span><span
+            >Hausspirit</span></div>
+        <p class="eyebrow">Operaciones</p>
+        <nav class="nav-list">
+            <button class="nav-item is-active" data-view="dashboard"><span
+                >◈</span>
+                Resumen</button>
+            <button class="nav-item" data-view="products"><span>▦</span>
+                Productos</button>
+            <button class="nav-item" data-view="categories"><span>◇</span>
+                Categorías</button>
+            <button class="nav-item" data-view="users"><span>◎</span>
+                Usuarios</button>
+            <button class="nav-item" data-view="sales"><span>↗</span>
+                Ventas</button>
+        </nav>
+        <div class="sidebar-note"><span class="status-dot"></span><div><strong
+                >API conectada</strong><small>PostgreSQL · local</small></div></div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div><p class="eyebrow">Panel de control</p><h1
+                    id="page-title"
+                >Resumen operativo</h1></div>
+            <button
+                class="button button-quiet"
+                id="refresh-button"
+                type="button"
+                title="Actualizar datos"
+            >↻ <span>Actualizar</span></button>
+        </header>
+        <div id="alert-region" class="alert-region" aria-live="polite"></div>
+        <section id="app-content" class="content-stack" aria-live="polite">
+            <div class="loading-state"><span class="loader"></span>Cargando
+                datos del negocio...</div>
+        </section>
+    </main>
+</div>
+
+<template id="dashboard-template">
+    <div class="metric-grid">
+        <article class="metric-card accent-lime"><span
+                class="metric-label"
+            >Productos activos</span><strong
+                id="metric-products"
+            >0</strong><small>en inventario</small></article>
+        <article class="metric-card accent-coral"><span
+                class="metric-label"
+            >Ventas registradas</span><strong id="metric-sales">0</strong><small
+            >transacciones</small></article>
+        <article class="metric-card accent-blue"><span
+                class="metric-label"
+            >Clientes</span><strong id="metric-users">0</strong><small>usuarios
+                creados</small></article>
+        <article class="metric-card accent-yellow"><span
+                class="metric-label"
+            >Valor vendido</span><strong id="metric-total">$0</strong><small
+            >acumulado</small></article>
+    </div>
+    <div class="dashboard-grid">
+        <section class="panel panel-dark"><div class="panel-heading"><div><p
+                        class="eyebrow"
+                    >Actividad reciente</p><h2>Últimas ventas</h2></div><button
+                    class="text-button"
+                    data-view="sales"
+                >Ver todas ↗</button></div><div
+                id="recent-sales"
+            ></div></section>
+        <section class="panel"><div class="panel-heading"><div><p
+                        class="eyebrow"
+                    >Inventario</p><h2>Stock bajo</h2></div><button
+                    class="text-button"
+                    data-view="products"
+                >Gestionar ↗</button></div><div id="low-stock"></div></section>
+    </div>
+</template>
+
+<template id="products-template"><div class="section-heading"><div><p
+                class="eyebrow"
+            >Catálogo</p><h2>Productos</h2></div><button
+            class="button button-primary"
+            data-action="new-product"
+        >+ Nuevo producto</button></div><div class="toolbar"><input
+            class="search-input"
+            id="product-search"
+            type="search"
+            placeholder="Buscar producto..."
+        /><span class="record-count" id="product-count"></span></div><div
+        class="panel table-panel"
+    ><div class="table-wrap"><table><thead><tr><th>Producto</th><th
+                        >Categoría</th><th>Precio</th><th>Stock</th><th
+                        ></th></tr></thead><tbody
+                    id="products-body"
+                ></tbody></table></div></div></template>
+
+<template id="categories-template"><div class="section-heading"><div><p
+                class="eyebrow"
+            >Clasificación</p><h2>Categorías</h2></div><button
+            class="button button-primary"
+            data-action="new-category"
+        >+ Nueva categoría</button></div><div
+        class="category-grid"
+        id="categories-grid"
+    ></div></template>
+
+<template id="users-template"><div class="section-heading"><div><p
+                class="eyebrow"
+            >Directorio</p><h2>Usuarios</h2></div><button
+            class="button button-primary"
+            data-action="new-user"
+        >+ Nuevo usuario</button></div><div class="panel table-panel"><div
+            class="table-wrap"
+        ><table><thead><tr><th>Nombre</th><th>Usuario</th><th>Correo</th><th
+                        >RUT</th><th></th></tr></thead><tbody
+                    id="users-body"
+                ></tbody></table></div></div></template>
+
+<template id="sales-template"><div class="section-heading"><div><p
+                class="eyebrow"
+            >Facturación</p><h2>Ventas</h2></div><button
+            class="button button-primary"
+            data-action="new-sale"
+        >+ Registrar venta</button></div><div class="panel table-panel"><div
+            class="table-wrap"
+        ><table><thead><tr><th>ID</th><th>Cliente</th><th>Fecha</th><th
+                        >Total</th><th></th></tr></thead><tbody
+                    id="sales-body"
+                ></tbody></table></div></div></template>
+
+<div class="modal-backdrop" id="modal" hidden><div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+    ><div class="modal-heading"><h2 id="modal-title"></h2><button
+                class="icon-button"
+                data-action="close-modal"
+                title="Cerrar"
+            >×</button></div><form id="entity-form"></form></div></div>
