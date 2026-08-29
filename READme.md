@@ -15,40 +15,8 @@ Un sistema integral de gestión de ventas desarrollado en Node.js para empresas 
 - **Interfaz Web**: Vistas con Handlebars para visualización de datos
 
 ## Instalación
-
-1. **Clonar el repositorio**
-```bash
-git clone <repository-url>
-cd m7_abp_orm
-```
-
-2. **Instalar dependencias**
-```bash
-npm install
-```
-
-3. **Configurar variables de entorno**
-
-Crear un archivo `.env` en la raíz del proyecto para asegurar tu información.
-
-4. **Configurar la base de datos**
-
-Ejecutar el script SQL en PostgreSQL:
-```bash
-psql -U usuario -d nombre_base_datos -f data/tablas.sql
-```
-
-5. **Ejecutar la aplicación**
-
-Modo desarrollo (con reinicio automático):
-```bash
-npm run dev
-```
-
-Modo producción:
-```bash
-npm start
-```
+Es una aplicación ejecutable desde Render, no requieres instalación adicional.
+URL en vivo aquí: https://m7-abp-orm.onrender.com/
 
 ## API Endpoints
 
@@ -133,21 +101,14 @@ npm start
 
 Para probar los endpoints de la API, se incluye una colección de Postman.
 
-Importar la colección en Postman para tener todos los endpoints preconfigurados.
-
 ## Desarrollo
 
 - **Hot Reload**: El proyecto está configurado con `node --watch` para reinicio automático en cambios
 - **Logging**: Morgan registra todas las peticiones HTTP en modo desarrollo
 - **Validación**: Middleware customizado para validar los datos de entrada.
 
-## Notas Importantes
-
-- Asegúrate de tener PostgreSQL corriendo antes de iniciar la aplicación
-- Las credenciales de la base de datos deben estar configuradas en el archivo `.env`
-- El ORM Sequelize sincroniza automáticamente los modelos con la base de datos al iniciar
-
 
 ## Sobre el Autor
 - Nombre Autor: Nate Castro
 - URL Repositorio: https://github.com/natedev-lab/m7_abp_orm.git
+- URL Render: https://m7-abp-orm.onrender.com/
